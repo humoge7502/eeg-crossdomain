@@ -84,3 +84,7 @@ the reported results.
 ## Requirements
 
 See `requirements.txt`. GPU (CUDA) required; tested on NVIDIA A100-SXM4-80GB.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
